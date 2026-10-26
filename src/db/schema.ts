@@ -70,6 +70,8 @@ export const users = pgTable("users", {
   isEmailVerified: boolean("is_email_verified")
     .default(false).notNull(),
 
+  refreshTokenHash: text("refresh_token_hash"),
+
   tokenVersion: integer("token_version")
     .default(0).notNull(),
 
